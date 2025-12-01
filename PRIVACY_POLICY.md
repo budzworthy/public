@@ -40,7 +40,7 @@ Our apps may use third-party services for advertising purposes. These services o
 
 ## Children's Privacy
 
-We do not knowingly collect personal information from children. Our apps are not directed to children, and we do not intentionally gather personal data from users under the age of 13.
+Our apps may be directed to children under the age of 13. We do not knowingly collect personal information from children. As stated in this policy, we do not store location data or collect personal information beyond what third-party advertising providers may collect in accordance with their own privacy policies.
 
 ## Data Security
 
@@ -63,6 +63,7 @@ Since we do not collect or store personal data (beyond what ad providers collect
 
 If you have any questions or concerns about this Privacy Policy, please contact us:
 - **Developer:** Daniel Budzinski (budzworthy)
+- **Email:** budzworthy@gmail.com
 - **GitHub:** https://github.com/budzworthy
 
 ## Summary
